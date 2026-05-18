@@ -1,0 +1,13 @@
+{
+  "name": "techlab-store",
+  "version": "1.0.0",
+  "description": "Gestion de productos TechLab ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "LucasRamallo",
+  "license": "ISC"
+}
